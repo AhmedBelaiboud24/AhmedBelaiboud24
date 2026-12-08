@@ -15,7 +15,7 @@
 ### 👋 À propos
 
 Développeur Full-Stack JavaScript basé en Algérie 🇩🇿, je conçois des applications web, mobiles et desktop de bout en bout.  
-Co-fondateur de **[BlackSlash.dev](https://blackslash.dev)** · Développeur chez **Kynex.global** · M1 ISI @ UMMTO.
+Co-fondateur de **[BlackSlash.dev](https://blackslash.dev)** · Développeur chez **Kynex.global** & CTO chez **elkahlanetwork** · M1 ISI @ UMMTO.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=1A3D34&height=1&section=header" width="100%"/>
 
