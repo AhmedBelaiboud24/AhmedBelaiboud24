@@ -1,77 +1,110 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C1A12,100:1A3D34&height=180&section=header&text=Ahmed%20Belaiboud&fontSize=40&fontColor=4ADE80&fontAlignY=45&desc=Full-Stack%20JavaScript%20Developer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20Desktop&descSize=15&descAlignY=65&descFontColor=E8F0EC" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:161616,100:262626&height=190&section=header&text=Ahmed%20Belaiboud&fontSize=42&fontColor=FFFFFF&fontAlignY=44&desc=Full-Stack%20%26%20Cross-Platform%20Software%20Engineer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20Desktop&descSize=14&descAlignY=66&descFontColor=B3B3B3" width="100%"/>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0C1A12?style=for-the-badge&logo=vercel&logoColor=4ADE80)](https://portfolio-ahmed-belaiboud.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-belaiboud-a81854278/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abelaiboud6@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://portfolio-ahmed-belaiboud.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1C1C1C?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/ahmed-belaiboud-a81854278/)
+[![Email](https://img.shields.io/badge/Email-2E2E2E?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:abelaiboud6@gmail.com)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=4ADE80&height=2&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=262626&height=1&section=header" width="100%"/>
 
-### 👋 À propos
+### À propos
 
-Développeur Full-Stack JavaScript basé en Algérie 🇩🇿, je conçois des applications web, mobiles et desktop de bout en bout.  
-Co-fondateur de **[BlackSlash.dev](https://blackslash.dev)** · Développeur chez **Kynex.global** & CTO chez **elkahlanetwork** · M2 ISI @ UMMTO.
+Ingénieur logiciel Full-Stack & Cross-Platform basé en Algérie 🇩🇿, spécialisé dans la conception d'architectures **web, mobiles, desktop et temps réel** de bout en bout.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1A3D34&height=1&section=header" width="100%"/>
+- **CTO** @ **El Kahla Network** — Plateforme logistique monorepo (API, Mobile, Admin)
+- **Développeur Full-Stack** @ **Kynex.global**
+- **Master 2 ISI** (Ingénierie des Systèmes d'Information) @ **UMMTO**
 
-### 🛠️ Stack technique
+<img src="https://capsule-render.vercel.app/api?type=rect&color=262626&height=1&section=header" width="100%"/>
 
-![](https://img.shields.io/badge/──_Frontend_──-1A3D34?style=flat-square&logoColor=4ADE80)
+### Stack technique
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<p>
+  <strong>Frontend</strong><br/>
+  <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=FFFFFF" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-111111?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" />
+</p>
 
-![](https://img.shields.io/badge/──_Mobile_&_Desktop_──-1A3D34?style=flat-square&logoColor=4ADE80)
+<p>
+  <strong>Mobile & Desktop</strong><br/>
+  <img src="https://img.shields.io/badge/React_Native-111111?style=flat-square&logo=react&logoColor=FFFFFF" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-111111?style=flat-square&logo=expo&logoColor=FFFFFF" alt="Expo" />
+  <img src="https://img.shields.io/badge/Tauri-111111?style=flat-square&logo=tauri&logoColor=FFFFFF" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Electron-111111?style=flat-square&logo=electron&logoColor=FFFFFF" alt="Electron" />
+</p>
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+<p>
+  <strong>Backend & Temps réel</strong><br/>
+  <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" />
+  <img src="https://img.shields.io/badge/AdonisJS-111111?style=flat-square&logo=adonisjs&logoColor=FFFFFF" alt="AdonisJS" />
+  <img src="https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
+  <img src="https://img.shields.io/badge/Rust_%2F_Axum-111111?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust / Axum" />
+  <img src="https://img.shields.io/badge/Socket.IO-111111?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/WebRTC-111111?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC" />
+</p>
 
-![](https://img.shields.io/badge/──_Backend_&_Database_──-1A3D34?style=flat-square&logoColor=4ADE80)
+<p>
+  <strong>Bases de données & ORM</strong><br/>
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-111111?style=flat-square&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Redis-111111?style=flat-square&logo=redis&logoColor=FFFFFF" alt="Redis" />
+  <img src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=FFFFFF" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=FFFFFF" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=FFFFFF" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=FFFFFF" alt="Supabase" />
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![AdonisJS](https://img.shields.io/badge/AdonisJS-5A45FF?style=flat-square&logo=adonisjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+<p>
+  <strong>DevOps & IA</strong><br/>
+  <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-111111?style=flat-square&logo=nginx&logoColor=FFFFFF" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git" />
+  <img src="https://img.shields.io/badge/Gemini_AI-111111?style=flat-square&logo=googlegemini&logoColor=FFFFFF" alt="Gemini AI" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1A3D34&height=1&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=262626&height=1&section=header" width="100%"/>
 
-### 🚀 Projets clés
+### Projets sélectionnés
 
 | Projet | Description | Stack |
-|--------|-------------|-------|
-| **[Assirem Confection](https://assirem-confection.com)** | ERP web + catalogue pour entreprise de confection | Next.js · Supabase · Gemini AI |
-| **[AutoPièces Stock Manager](https://github.com/AhmedBelaiboud24/Stock-manager)** | App desktop de gestion de stock & facturation | Electron · React · SQLite |
-| **[SamTour](https://samtour.net)** | Plateforme de réservation pour agence de voyage | Next.js · TypeScript · MySQL |
-| **[SC Metal](https://scmetal-dz.com)** | Site vitrine pour entreprise industrielle | Next.js · TypeScript |
-| **[Britannia Language Center](https://britania-language-center.vercel.app)** | Plateforme école de langues + inscriptions en ligne | Next.js · Express · Google Sheets API |
-| **[ElegantShop](https://elegant-shop-ecommerce.vercel.app)** | E-commerce complet avec panier & compte utilisateur | React · TypeScript · Bootstrap |
-| **[Voyage Express](https://voyage-expressagency.vercel.app)** | Site vitrine pour agence de voyage | Next.js · TypeScript · Bootstrap |
+| :--- | :--- | :--- |
+| **El Kahla** *(Privé)* | Plateforme monorepo de mise en relation commerçants & livreurs indépendants en Algérie (API, Mobile & Dashboard Admin) | AdonisJS v6 · PostgreSQL · Expo · Next.js |
+| **OPHRYZ** *(Privé)* | Écosystème multi-plateforme (Web, Mobile, Desktop natif & API) en architecture monorepo | Next.js · Expo · Tauri · AdonisJS · Docker |
+| **TaxiPlanet** *(Privé)* | Application mobile de mobilité / VTC avec backend haute performance & temps réel | React Native · Expo · Rust (Axum) · PostgreSQL · Redis |
+| **Ackomu** *(Académique M2)* | Plateforme sociale temps réel style Discord avec appels audio/vidéo P2P | React 19 · Vite · Tailwind v4 · WebRTC · Socket.IO |
+| **CaissePro Alimentation** *(Privé)* | Logiciel desktop POS / caisse & gestion commerciale hors-ligne | Electron · React · TypeScript · SQLite · Vite |
+| **[DevFiller](https://github.com/AhmedBelaiboud24/dev-filler)** | Extension Chrome IA de remplissage intelligent de formulaires pour développeurs | Chrome MV3 · TypeScript · Gemini / Claude / OpenAI |
+| **[Assirem Confection](https://assirem-confection.com)** | ERP web & catalogue intelligent pour entreprise de confection | Next.js · Supabase · Gemini AI |
+| **[AutoPièces Stock Manager](https://github.com/AhmedBelaiboud24/Stock-manager)** | Application desktop de gestion de stock & facturation | Electron · React · SQLite |
+| **[SamTour](https://samtour.net)** | Plateforme de réservation en ligne pour agence de voyage | Next.js · TypeScript · MySQL |
+| **[SC Metal](https://scmetal-dz.com)** | Site vitrine institutionnel pour entreprise industrielle | Next.js · TypeScript |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1A3D34&height=1&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=262626&height=1&section=header" width="100%"/>
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=AhmedBelaiboud24&theme=dark&hide_border=true&background=0C1A12&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedBelaiboud24&layout=compact&theme=dark&hide_border=true&bg_color=0C1A12&title_color=4ADE80&text_color=E8F0EC)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=4ADE80&height=2&section=header" width="100%"/>
+### Statistiques GitHub
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=AhmedBelaiboud24&color=4ADE80&style=flat-square&label=Profile+Views)
+<img src="https://github-readme-streak-stats.herokuapp.com?user=AhmedBelaiboud24&theme=dark&hide_border=false&border=262626&background=0D0D0D&ring=FFFFFF&fire=E5E5E5&currStreakNum=FFFFFF&sideNums=E5E5E5&currStreakLabel=A3A3A3&sideLabels=A3A3A3&dates=737373" height="175"/>
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedBelaiboud24&layout=compact&hide_border=false&border_color=262626&bg_color=0D0D0D&title_color=FFFFFF&text_color=B3B3B3" height="175"/>
 
 </div>
+
+<br/>
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=AhmedBelaiboud24&color=1C1C1C&style=flat-square&label=PROFILE+VIEWS)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:262626,50:161616,100:0A0A0A&height=70&section=footer" width="100%"/>
