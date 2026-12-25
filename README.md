@@ -16,7 +16,7 @@
 
 Ingénieur logiciel Full-Stack & Cross-Platform basé en Algérie 🇩🇿, spécialisé dans la conception d'architectures **web, mobiles, desktop et temps réel** de bout en bout.
 
-- **CTO** @ **El Kahla Network** — Plateforme logistique monorepo (API, Mobile, Admin)
+- **CTO** @ **El Kahla Network** 
 - **Développeur Full-Stack** @ **Kynex.global**
 - **Master 2 ISI** (Ingénierie des Systèmes d'Information) @ **UMMTO**
 
